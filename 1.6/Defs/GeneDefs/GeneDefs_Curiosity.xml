@@ -15,8 +15,7 @@
 		<defName>VRE_Curiosity_Shooting</defName>
 		<label>shooting curiosity</label>
 		<displayOrderInCategory>0</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Shooting which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Shooting completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Shooting which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Shooting completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityShooting</iconPath>		
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -29,8 +28,7 @@
 		<defName>VRE_Curiosity_Melee</defName>
 		<label>melee curiosity</label>
 		<displayOrderInCategory>1</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Melee which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Melee completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Melee which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Melee completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityMelee</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -43,8 +41,7 @@
 		<defName>VRE_Curiosity_Construction</defName>
 		<label>construction curiosity</label>
 		<displayOrderInCategory>2</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Construction which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Construction completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Construction which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Construction completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityConstruction</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -57,8 +54,7 @@
 		<defName>VRE_Curiosity_Mining</defName>
 		<label>mining curiosity</label>
 		<displayOrderInCategory>3</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Mining which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Mining completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Mining which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Mining completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityMining</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -71,8 +67,7 @@
 		<defName>VRE_Curiosity_Cooking</defName>
 		<label>cooking curiosity</label>
 		<displayOrderInCategory>4</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Cooking which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Cooking completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Cooking which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Cooking completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityCooking</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -85,8 +80,7 @@
 		<defName>VRE_Curiosity_Plants</defName>
 		<label>plants curiosity</label>
 		<displayOrderInCategory>5</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Plants which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Plants completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Plants which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Plants completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityPlants</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -99,8 +93,7 @@
 		<defName>VRE_Curiosity_Animals</defName>
 		<label>animals curiosity</label>
 		<displayOrderInCategory>6</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Animals which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Animals completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Animals which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Animals completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityAnimals</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -113,8 +106,7 @@
 		<defName>VRE_Curiosity_Crafting</defName>
 		<label>crafting curiosity</label>
 		<displayOrderInCategory>7</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Crafting which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Crafting completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Crafting which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Crafting completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityCrafting</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -127,8 +119,7 @@
 		<defName>VRE_Curiosity_Artistic</defName>
 		<label>artistic curiosity</label>
 		<displayOrderInCategory>8</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Artistic which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Artistic completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Artistic which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Artistic completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityArtistic</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -141,8 +132,7 @@
 		<defName>VRE_Curiosity_Medicine</defName>
 		<label>medicine curiosity</label>
 		<displayOrderInCategory>9</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Medicine which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Medical completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Medicine which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Medical completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityMedical</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -155,8 +145,7 @@
 		<defName>VRE_Curiosity_Social</defName>
 		<label>social curiosity</label>
 		<displayOrderInCategory>10</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Social which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Social completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Social which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Social completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriositySocial</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
@@ -169,8 +158,7 @@
 		<defName>VRE_Curiosity_Intellectual</defName>
 		<label>intellectual curiosity</label>
 		<displayOrderInCategory>11</displayOrderInCategory>
-		<description>The carrier has a natural curiosity for Intellectual which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Intellectual completely. 
-		</description>
+		<description>The carrier has a natural curiosity for Intellectual which makes them gain recreation whenever they learn it. Furthermore, curiosity prevents skill loss in Intellectual completely.</description>
 		<iconPath>UI/Icons/Genes/Curiosity/Gene_CuriosityIntellectual</iconPath>
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
